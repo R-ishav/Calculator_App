@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/result_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="end"
+        android:padding="15dp"
+        android:text="0"
+        android:textColor="#ffffff"
+        android:textSize="48sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:id="@+id/input_area"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/result_view"
+        android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/num1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="First Number"
+            android:inputType="numberDecimal"
+            android:textColor="#ffffff"
+            android:textColorHint="#88ffffff" />
+
+        <EditText
+            android:id="@+id/num2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Second Number"
+            android:inputType="numberDecimal"
+            android:textColor="#ffffff"
+            android:textColorHint="#88ffffff" />
+    </LinearLayout>
+
+    <GridLayout
+        android:id="@+id/operators"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/input_area"
+        android:layout_marginTop="20dp"
+        android:columnCount="4">
+
+        <Button android:id="@+id/btn_add" android:text="+" android:layout_columnWeight="1" />
+        <Button android:id="@+id/btn_sub" android:text="-" android:layout_columnWeight="1" />
+        <Button android:id="@+id/btn_mul" android:text="*" android:layout_columnWeight="1" />
+        <Button android:id="@+id/btn_div" android:text="/" android:layout_columnWeight="1" />
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btn_equal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/operators"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="#FF9800"
+        android:text="=" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:text="Designed By Rishav Raj 2330429"
+        android:textColor="#88ffffff"
+        android:textSize="14sp" />
+
+</RelativeLayout>
